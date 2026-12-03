@@ -1,0 +1,51 @@
+{
+  "name": "dsh-model-label",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Show the current model's display name on the composer dock row, for every session.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-bundle",
+    "model"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ghanthony/dsh-model-label.git"
+  },
+  "homepage": "https://github.com/ghanthony/dsh-model-label#readme",
+  "bugs": {
+    "url": "https://github.com/ghanthony/dsh-model-label/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "package.json",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "react": "^18.3.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

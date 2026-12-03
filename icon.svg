@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Model label">
+  <rect x="6" y="14" width="52" height="36" rx="8" fill="none" stroke="#247bbf" stroke-width="4"/>
+  <rect x="14" y="26" width="24" height="4" rx="2" fill="#247bbf"/>
+  <rect x="14" y="36" width="34" height="4" rx="2" fill="#247bbf" opacity="0.55"/>
+</svg>
